@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Doorway Effect: Why You Forget What You Were Doing",
+      "hook": "Ever walked into a room and instantly forgotten why you went there? Your brain just hit 'delete' on purpose.",
+      "why_watch": "It addresses a universal, daily quirk that everyone experiences, explaining it with surprising cognitive neuroscience.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for 1 Second?",
+      "hook": "If the Earth stopped spinning for just a single second, almost everything on the surface would instantly launch sideways at 1,000 miles per hour.",
+      "why_watch": "High-stakes 'what if' scenarios trigger strong curiosity and mental visualization of extreme physics.",
+      "viral_score": 9,
+      "production_difficulty": 5
+    },
+    {
+      "topic": "Self-Healing Ancient Roman Concrete",
+      "hook": "Modern concrete crumbles after 50 years, but 2,000-year-old Roman piers are actually getting stronger every day.",
+      "why_watch": "Reveals lost ancient technology and a counterintuitive truth about modern engineering versus ancient knowledge.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Immortal Jellyfish (Turritopsis dohrnii)",
+      "hook": "There is a creature on Earth that cannot die of old age—it literally ages backwards whenever it gets injured or sick.",
+      "why_watch": "Sounds like science fiction, but it is real biology; naturally provokes amazement and shares.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Point Nemo: The Most Isolated Place on Earth",
+      "hook": "If you swim at Point Nemo, the closest living humans are astronauts floating 400 kilometers above you in space.",
+      "why_watch": "Evokes 'thalassophobia' and existential awe about how vast and desolate our planet still is.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Aerogel: The Solid Made of 99.8% Air",
+      "hook": "Scientists created a material nicknamed 'frozen smoke' that is 99% air, can stop a bullet, and blocks direct flamethrower heat.",
+      "why_watch": "Visually stunning and counter-intuitive material science always hooks viewers who like tech and tactile wonders.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Rogue Planets: Worlds Wandering in the Dark",
+      "hook": "There are billions of rogue planets wandering through our galaxy with no sun, no sunrise, and pitch-black skies.",
+      "why_watch": "Cosmic horror blended with real astrophysics; taps into deep fascination with the unknown corners of space.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Tunguska Event of 1908",
+      "hook": "In 1908, an explosion 1,000 times stronger than Hiroshima flattened 80 million trees, but left behind zero impact craters.",
+      "why_watch": "A genuine historical mystery backed by science, satisfying audiences who love unsolved natural phenomena.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Tetris Effect and Brain Rewiring",
+      "hook": "If you play a game or repeat a task for too long, your brain will force you to hallucinate it right as you fall asleep.",
+      "why_watch": "Relatable gamer/screen experience backed by psychology, making viewers realize they have personally felt this effect.",
+      "viral_score": 7,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The 1859 Carrington Event: What Happens When the Sun Attacks",
+      "hook": "In 1859, a solar storm caused telegraph machines to burst into flames and operate without power. If it happened today, the internet would instantly die.",
+      "why_watch": "Taps into modern dependency on technology and the existential threat posed by natural solar cycles.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    }
+  ]
+}
