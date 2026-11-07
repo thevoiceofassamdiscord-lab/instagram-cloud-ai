@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Boötes Void: The Scariest Emptiness in the Universe",
+      "hook": "There is a 330-million-light-year hole in deep space where almost nothing exists.",
+      "why_watch": "Taps into cosmic curiosity and existential dread by explaining that an area of space that should contain 10,000 galaxies holds only around 60.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "What Happens If Earth Stops Spinning for 5 Seconds?",
+      "hook": "If Earth stopped rotating for just five seconds, the atmosphere would continue moving at up to 1,000 miles per hour.",
+      "why_watch": "High-retention 'what if' scenario with dramatic, visual physics consequences that keep viewers watching until the end.",
+      "viral_score": 9,
+      "production_difficulty": 5
+    },
+    {
+      "topic": "The Loudest Sound Ever Recorded in Human History",
+      "hook": "In 1883, an event on Earth made a sound so loud it ruptured eardrums 40 miles away and circled the globe four times.",
+      "why_watch": "Features the 1883 Krakatoa eruption; people love extreme, mind-bending historical records based on real physics.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Immortal Jellyfish (Turritopsis dohrnii)",
+      "hook": "Scientists discovered an organism that can hit a biological 'reset button' and live forever.",
+      "why_watch": "Biological immortality sounds like science fiction; explaining the actual cellular transdifferentiation process is fascinating and universally understandable.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Gravitational Time Dilation Near a Black Hole",
+      "hook": "If you spent one hour near the event horizon of a supermassive black hole, decades could pass on Earth.",
+      "why_watch": "Popularized by movies like Interstellar, the actual science of Einstein's general relativity remains endlessly counterintuitive and captivating.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Antikythera Mechanism: A 2,000-Year-Old Analog Computer",
+      "hook": "In 1901, divers found a bronze artifact from ancient Greece that contained precision gearing not seen again for a millennium.",
+      "why_watch": "Combines archaeology, lost technology, and mystery without leaning into pseudoscientific conspiracy theories.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The 'Wood Wide Web': Underground Tree Networks",
+      "hook": "Trees aren't isolated organisms—they have an underground biological network they use to send food and warnings to each other.",
+      "why_watch": "Reframes an everyday object (trees) into a complex, communicative super-organism using mycorrhizal fungal networks.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Great Attractor",
+      "hook": "Our galaxy is being pulled toward an invisible point in space at over 1.3 million miles per hour, and we can't see what it is.",
+      "why_watch": "Real, peer-reviewed astrophysics mystery hidden behind the Milky Way's 'Zone of Avoidance' that sparks intense curiosity.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Overview Effect in Psychology",
+      "hook": "Almost every astronaut who looks at Earth from space undergoes a permanent psychological shift.",
+      "why_watch": "Deeply emotional and philosophical exploration of human psychology and global unity without political bias.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Tetris Effect: How Repetitive Actions Rewire the Brain",
+      "hook": "If you play a game or repeat a visual task for hours, your brain will physically begin projecting it into the real world.",
+      "why_watch": "Extremely relatable neuroscientific phenomenon that many viewers have personally experienced without knowing the science behind it.",
+      "viral_score": 7,
+      "production_difficulty": 2
+    }
+  ]
+}
