@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "Strange Matter: The Contagion of the Universe",
+      "hook": "There might be a substance in deep space so dangerous that touching a single atom of it would convert the entire Earth into dense sludge.",
+      "why_watch": "It blends legitimate cutting-edge astrophysics with apocalyptic curiosity, triggering intense awe and existential dread.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Third Man Syndrome",
+      "hook": "When people are near death in extreme environments, an invisible companion often appears out of nowhere to guide them to safety.",
+      "why_watch": "Psychological survival mysteries feel paranormal but are grounded in documented human neuroscience, captivating both skeptics and believers.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for One Second?",
+      "hook": "If the Earth stopped spinning for literally one single second, you would instantly be thrown sideways at up to 1,000 miles per hour.",
+      "why_watch": "Hypothetical disaster scenarios appeal immediately to short-form audiences because the stakes are catastrophic and easy to visualize.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Dancing Plague of 1518",
+      "hook": "In 1518, hundreds of people danced uncontrollably in the streets for weeks until their hearts burst—and historians still can't agree on why.",
+      "why_watch": "Bizarre, dark historical oddities instantly disrupt feed scrolling because the premise sounds completely made up despite being well-documented.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Point Nemo: The Most Isolated Place on Earth",
+      "hook": "If you stand at this exact spot in the ocean, the closest humans to you are orbiting above on the International Space Station.",
+      "why_watch": "Humans have an innate fascination with extreme isolation, deep oceans, and the spacecraft graveyard hidden miles beneath the surface.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Call of the Void (L'appel du vide)",
+      "hook": "Ever stood on a high ledge and felt a sudden, terrifying urge to jump? Psychologists have a name for this, and it actually means your brain is working correctly.",
+      "why_watch": "It normalizes a deeply personal, taboo intrusive thought that millions silently experience, triggering massive comment-section validation and sharing.",
+      "viral_score": 10,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Pando: The 100-Acre Single Living Organism",
+      "hook": "This entire forest of 40,000 trees isn't a forest—it is literally one single, ancient living tree connected by a single root system.",
+      "why_watch": "It completely shatters everyday perceptions of what an organism can be, offering stunning visual storytelling possibilities.",
+      "viral_score": 7,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Earth's Core is Younger Than Its Surface",
+      "hook": "Earth's core is technically 2.5 years younger than its crust, and Albert Einstein proved why over a century ago.",
+      "why_watch": "It sounds like a logical impossibility, creating an irresistible curiosity gap that keeps viewers locked in to hear the physics explanation.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Kola Superdeep Borehole",
+      "hook": "Scientists spent 20 years drilling the deepest hole on Earth, until the temperature spiked to 356 degrees and the rock began behaving like plastic.",
+      "why_watch": "Underground exploration taps into humanity's primal fear of the deep unknown, blending engineering marvel with planetary extremes.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The 10,000-Year Clock Inside a Mountain",
+      "hook": "Inside a remote mountain, engineers are currently assembling a colossal mechanical clock designed to tick uninterrupted for 10,000 years.",
+      "why_watch": "Megastructure engineering and deep-time concepts provoke philosophical reflection about humanity's legacy and future survival.",
+      "viral_score": 7,
+      "production_difficulty": 4
+    }
+  ]
+}
