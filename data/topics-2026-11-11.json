@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Doorway Effect (Why You Forget When Entering a Room)",
+      "hook": "Ever walked into a room and completely forgot why you went in? Your brain just hit 'save and quit'.",
+      "why_watch": "It addresses an extremely common, relatable daily experience and explains the surprising cognitive science (event boundaries) behind it.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The 28,000-Year Diamond Nuclear Battery",
+      "hook": "Scientists created a battery out of nuclear waste that could power a device for nearly 28,000 years without recharging.",
+      "why_watch": "Sounds like science fiction, evokes extreme curiosity about infinite clean energy and the future of consumer tech.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "What If Earth Lost Oxygen for Just 5 Seconds?",
+      "hook": "If Earth lost all oxygen for just five seconds, daytime would turn pitch black and every concrete building would instantly crumble.",
+      "why_watch": "High-stakes 'what-if' scenario with counterintuitive scientific consequences that shock viewers right away.",
+      "viral_score": 10,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Turritopsis dohrnii: The Biologically Immortal Jellyfish",
+      "hook": "There is a creature living in our oceans right now that can literally reset its age and live forever.",
+      "why_watch": "Immortality is one of humanity's greatest fascinations; seeing an organism actually achieve it triggers deep curiosity.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Underground 'Internet' of Trees (Mycelium Network)",
+      "hook": "Trees are secretly talking to each other, trading resources, and warning neighbors about attacks using a fungal internet.",
+      "why_watch": "Completely changes how people look at nature and forests, turning static plants into dynamic, communicating communities.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Boomerang Nebula: Coldest Known Place in the Universe",
+      "hook": "The coldest spot in the universe isn't in deep, empty space—it's inside this glowing cosmic ghost.",
+      "why_watch": "Blows minds with extreme space statistics, explaining how expanding gas can drop temperature below even the cosmic background radiation.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Baader-Meinhof Phenomenon (Frequency Illusion)",
+      "hook": "Ever learn a brand new word and suddenly start hearing it three times a day? You're not crazy—it's a brain glitch.",
+      "why_watch": "Validates a weird, eerie feeling everyone has had, providing an empowering scientific explanation that viewers love to share.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Rogue Planets: Billions of Worlds Wandering in the Dark",
+      "hook": "There are billions of planets drifting through our galaxy that have no sun, no sunrise, and no warmth.",
+      "why_watch": "Combines awe, cosmic horror, and curiosity about whether subsurface life could exist on these orphaned worlds.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Unbreakable Voynich Manuscript",
+      "hook": "A 600-year-old book written in a language that neither world-class codebreakers nor modern supercomputers can read.",
+      "why_watch": "True historical mysteries with bizarre illustrations captivate viewers and invite them to speculate in the comments.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Spaghettification: Falling Into a Black Hole",
+      "hook": "If you fell feet-first into a black hole, gravity would stretch your body into a single-atom-wide strand of pasta.",
+      "why_watch": "Visceral, terrifying, and visually arresting physics concept that is easy to visualize and share.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    }
+  ]
+}
