@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "Rogue Planets in Deep Space",
+      "hook": "There are billions of pitch-black planets wandering through our galaxy without a star—and one could be drifting right through our solar neighborhood.",
+      "why_watch": "Taps into cosmic mystery, existential wonder, and fear of the vast unknown using high-concept space science.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Biological Reset of the Immortal Jellyfish",
+      "hook": "There is a creature living in our oceans right now that can literally hit a biological rewind button whenever it gets old or injured.",
+      "why_watch": "The concept of biological immortality defies intuitive understanding of life and aging, driving intense curiosity and debate.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Point Nemo: The Loneliest Spot on Earth",
+      "hook": "If you find yourself floating at Point Nemo, the closest human beings to you are usually astronauts aboard the International Space Station.",
+      "why_watch": "Extreme geography and intense isolation trigger thalassophobia and wonder about extreme earthly limits.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Frequency Illusion (Baader-Meinhof Phenomenon)",
+      "hook": "Ever learn a random new word or buy a specific car, and suddenly you start seeing it everywhere? Your brain is actually tricking you.",
+      "why_watch": "Instantly relatable everyday experience that almost everyone has noticed but few know the scientific term or explanation for.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "What If All GPS Satellites Shut Down Right Now?",
+      "hook": "If global GPS satellites suddenly stopped transmitting right this second, modern society would start falling apart in under two hours—and not just your map app.",
+      "why_watch": "Reveals the hidden dependencies of everyday life (banking systems, energy grids, telecommunications) in a high-stakes scenario.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Antikythera Mechanism: The 2,000-Year-Old Analog Computer",
+      "hook": "In 1901, divers found a bronze artifact from ancient Greece containing complex gearwork that historians believed wasn't invented for another millennium.",
+      "why_watch": "Combines historical mystery with astonishing lost technology, challenging viewers' assumptions about ancient human capabilities.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Coldest Place in the Universe Is on Earth",
+      "hook": "The absolute coldest spot in the entire known universe isn't in deep space or on Pluto—it's located inside a lab in Massachusetts.",
+      "why_watch": "Counter-intuitive physics fact that subverts expectations about deep space versus human engineering.",
+      "viral_score": 7,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Science Behind 'The Call of the Void'",
+      "hook": "Have you ever stood on a high ledge and felt an irrational, split-second impulse to jump? Psychologists actually have a name for this terrifying sensation.",
+      "why_watch": "Addresses a widespread, uncomfortable intrusive thought that people rarely talk about, providing validation and scientific closure.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The 1859 Carrington Event: What If It Happened Today?",
+      "hook": "In 1859, a solar storm made telegraph machines catch fire and operate with no power. If that same storm hit Earth today, it would erase trillions in electronics.",
+      "why_watch": "Balances real historical record with impending catastrophic risk, triggering high engagement and comment debates.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "How Death Valley's Sailing Stones Actually Move",
+      "hook": "For nearly a century, massive boulders in Death Valley were mysteriously sliding across the flat desert floor, leaving behind tracks with no footprints.",
+      "why_watch": "Classic natural mystery with an elegant, surprising scientific solution (thin ice sheets and light wind) that delivers a satisfying payoff.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    }
+  ]
+}
