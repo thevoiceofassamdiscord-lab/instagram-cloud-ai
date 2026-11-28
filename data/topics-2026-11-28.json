@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Boötes Void: The Creepiest Place in the Universe",
+      "hook": "What if you were dropped into a spot in the universe so empty, you couldn't see a single star in any direction?",
+      "why_watch": "Taps into existential curiosity and cosmic dread; viewers love high-concept space trivia with visual scale.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Frequency Illusion (Baader-Meinhof Phenomenon)",
+      "hook": "Have you ever learned a new word or noticed a car, and suddenly started seeing it everywhere? Your brain is playing a trick on you.",
+      "why_watch": "Instantly relatable daily psychological mystery; users immediately self-identify and comment their own examples.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Biological Immortality: The Creature That Never Dies of Old Age",
+      "hook": "There is a creature living in our oceans that discovered biological immortality millions of years before humans existed.",
+      "why_watch": "Challenges the fundamental rule of life and death; short, fascinating biological breakdown.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Subsea Internet Cables: The Fragile Physical Internet",
+      "hook": "99% of all international internet data doesn't travel through satellites—it travels through thin glass tubes sitting at the bottom of the ocean.",
+      "why_watch": "Busts the common misconception about the 'cloud' and reveals how fragile modern global infrastructure actually is.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Ancient Rome's Self-Healing Concrete Secret",
+      "hook": "Modern concrete crumbles in decades, but 2,000-year-old Roman structures are actually getting stronger. Science finally knows why.",
+      "why_watch": "Appeals to historical curiosity and material science; creates awe over lost-and-found ancient knowledge.",
+      "viral_score": 7,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Coldest Object in the Universe Was Made by Humans",
+      "hook": "The coldest temperature in the known universe isn't in deep space—it was created right here on Earth inside a lab.",
+      "why_watch": "Counter-intuitive scientific twist that subverts viewer expectations about deep space.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Gravitational Time Dilation: Your Head Ages Faster Than Your Feet",
+      "hook": "Your head is technically older than your feet, and Albert Einstein proved the reason why.",
+      "why_watch": "Mind-bending physics concept explained through an intuitive, personal comparison that sparks immediate curiosity.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The High Place Phenomenon ('The Call of the Void')",
+      "hook": "Have you ever stood on a high balcony and felt an inexplicable, sudden urge to jump? You aren't crazy—it's actually a safety mechanism.",
+      "why_watch": "Addresses a widespread, secret psychological experience people rarely discuss openly, driving massive comments and shares.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Antikythera Mechanism: An Impossible Ancient Computer",
+      "hook": "In 1901, divers discovered a 2,000-year-old geared computer at the bottom of the sea that shouldn't historically exist.",
+      "why_watch": "True archaeological mystery that borders on science fiction; high re-watchability as viewers study the intricate gear mechanism.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for Just 5 Seconds?",
+      "hook": "If the Earth suddenly stopped spinning for just five seconds, the atmosphere would weaponize into a 1,000-mile-per-hour supersonic wind.",
+      "why_watch": "High-stakes 'what if' hypothetical with dramatic, cinematic consequences that hold viewer attention until the final second.",
+      "viral_score": 9,
+      "production_difficulty": 5
+    }
+  ]
+}
