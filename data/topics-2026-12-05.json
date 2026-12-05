@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "Rogue Planets in Deep Space",
+      "hook": "There are trillions of planets drifting through interstellar space completely detached from any star—and some might harbor oceans under miles of ice.",
+      "why_watch": "Taps into existential curiosity, space mystery, and the counterintuitive reality that habitable worlds could exist in pitch darkness.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Frequency Illusion (Baader-Meinhof Phenomenon)",
+      "hook": "Ever learn a random new word and suddenly hear it three times in 24 hours? Your brain is running a psychological filter trick.",
+      "why_watch": "Instantly relatable everyday mystery; viewers love discovering the cognitive mechanisms behind their personal quirks.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Late Bronze Age Collapse",
+      "hook": "In roughly 50 years, nearly every advanced civilization in the Mediterranean collapsed simultaneously, setting humanity back centuries.",
+      "why_watch": "Historical mystery meets societal fragility; evokes cinematic apocalyptic tension using real historical evidence.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Biological Immortality in Turritopsis dohrnii",
+      "hook": "There is a creature living in our oceans that can reset its age to zero whenever it gets injured, sick, or old.",
+      "why_watch": "Biological facts that sound like fantasy capture attention immediately and spark debate about human longevity.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Kessler Syndrome and Orbital Catastrophe",
+      "hook": "A single stray bolt traveling at 17,000 miles per hour could trigger a domino effect that permanently cuts humanity off from space.",
+      "why_watch": "Clear technological consequence with massive modern stakes; explains how everyday essentials like GPS and internet could vanish overnight.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Gravitational Time Dilation at Earth's Core",
+      "hook": "Because of general relativity, the core of planet Earth is actually two and a half years younger than its crust.",
+      "why_watch": "Mind-bending physics fact that contradicts basic intuition about age and time, prompting rewinds and comments.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Boiling River of the Amazon (Shanay-Timpishka)",
+      "hook": "Hidden deep in the Peruvian rainforest is a four-mile river so intensely hot that anything falling in gets boiled alive within seconds.",
+      "why_watch": "Extreme nature mystery; showcases an astonishing geological anomaly that feels like fiction but is 100% real.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Ganzfeld Effect and Sensory Hallucinations",
+      "hook": "If you completely neutralize your senses for just 20 minutes, your brain panics and starts manufacturing its own hallucinations.",
+      "why_watch": "Fascinating psychology about how the human brain creates reality; triggers curiosity without promoting harmful action.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "What If Earth Instantly Lost Its Moon?",
+      "hook": "If the Moon disappeared right now, the tides wouldn't just vanish—Earth's entire axis would wobble into catastrophic climatic chaos.",
+      "why_watch": "'What if' questions perform exceptionally well on short-form platforms because they re-contextualize familiar celestial bodies.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Voyager 1's Ridiculously Ancient Computer",
+      "hook": "The farthest human-made object in history is currently cruising through interstellar space powered by a computer weaker than your car key fob.",
+      "why_watch": "Astonishing contrast between modern tech obsession and early space engineering resilience; highlights sheer human ingenuity.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    }
+  ]
+}
