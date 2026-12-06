@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Boötes Void: The Great Nothing of the Universe",
+      "hook": "There is a 330-million-light-year hole in deep space where almost nothing exists.",
+      "why_watch": "Taps into existential curiosity and cosmic dread; audiences are fascinated by massive celestial anomalies that science struggles to explain.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The 400-Year-Old Greenland Shark",
+      "hook": "There is a creature swimming in the Arctic right now that was born before Shakespeare wrote Hamlet.",
+      "why_watch": "Extreme longevity shatters human perception of lifespan; it anchors a mysterious deep-sea animal to relatable human history.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Doorway Effect (Event Boundary Phenomenon)",
+      "hook": "Ever walked into a room and instantly forgot why you went in? Your brain literally just cleared its cache.",
+      "why_watch": "It addresses an intensely relatable everyday frustration and explains it through clean, validated cognitive psychology.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Quantum Locking and Superconductors",
+      "hook": "Scientists figured out how to pin objects frozen in mid-air using a physics trick that looks completely fake.",
+      "why_watch": "High visual novelty; magnetic levitation video clips inherently trigger viewer skepticism and high retention.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Kola Superdeep Borehole",
+      "hook": "Humans spent 20 years drilling the deepest hole into Earth, but they had to stop when the rock began acting like plastic.",
+      "why_watch": "Combines a real-life 'journey to the center of the Earth' narrative with myth-busting about urban legends from the project.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Late Bronze Age Collapse",
+      "hook": "Over 3,000 years ago, nearly every advanced civilization on Earth collapsed at the exact same time—and we still aren't fully sure why.",
+      "why_watch": "A legendary historical mystery with strong narrative tension, drawing modern parallels to interconnected supply-chain fragility.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Call of the Void (L'appel du vide)",
+      "hook": "Have you ever stood on a cliff edge and felt a sudden, weird urge to jump? You aren't crazy—your brain was actually trying to save your life.",
+      "why_watch": "De-stigmatizes a universally experienced but rarely discussed intrusive thought using evolutionary psychology.",
+      "viral_score": 10,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for 5 Seconds?",
+      "hook": "If the Earth suddenly stopped rotating for just five seconds, the atmosphere would still be moving at 1,000 miles per hour.",
+      "why_watch": "Classic high-stakes 'what if' scenario that visualizes sudden global physics chaos in a compact, step-by-step breakdown.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Ophiocordyceps: The Zombie Fungus Mechanism",
+      "hook": "There is a real parasite that strips an insect of its free will, turns it into a puppet, and forces it to climb to its death.",
+      "why_watch": "Real-world biological horror that appeals to curiosity and fans of speculative survival fiction.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Rogue Planets: The Nomads of the Galaxy",
+      "hook": "There are billions of rogue planets wandering through our galaxy completely alone, with no star to orbit.",
+      "why_watch": "Introduces a chilling astronomical reality most casual viewers do not know about, challenging the assumption that planets need solar systems.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    }
+  ]
+}
