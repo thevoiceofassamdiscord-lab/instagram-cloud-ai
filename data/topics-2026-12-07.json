@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Boötes Void: The Loneliest Spot in the Universe",
+      "hook": "There is a 330-million-light-year hole in the universe where almost nothing exists.",
+      "why_watch": "Taps into cosmic scale, existential curiosity, and space mystery; easily keeps viewers hooked with mind-boggling spatial comparisons.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Doorway Effect: Why You Forget Why You Entered a Room",
+      "hook": "Ever walked into a room and instantly forgot why? Your brain didn't glitch—it did this on purpose.",
+      "why_watch": "Instantly relatable daily occurrence explained through cognitive psychology ('event boundaries'), prompting comments and shares.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Immortal Jellyfish (Turritopsis dohrnii)",
+      "hook": "Biologists discovered a creature that can literally age in reverse when it gets old or injured.",
+      "why_watch": "Biological anomaly that breaks the universal rule of aging and death; sparks high curiosity and debate about human longevity.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for 5 Seconds?",
+      "hook": "If the Earth stopped spinning for just five seconds, you would immediately be launched eastward at 1,000 miles per hour.",
+      "why_watch": "Extreme high-stakes hypothetical scenario combining physics, cataclysmic imagery, and immediate attention retention.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Kola Superdeep Borehole",
+      "hook": "In 1970, scientists tried to drill straight through Earth's crust—until the rock at 12 kilometers deep started acting like plastic.",
+      "why_watch": "Real-world subterranean exploration mystery, debunking internet urban legends while revealing bizarre geological facts.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Coldest Place in the Universe Is Inside a Lab",
+      "hook": "The coldest spot in the entire known universe isn't deep space—it's sitting inside a lab on Earth.",
+      "why_watch": "Counterintuitive tech and physics fact; explains dilution refrigerators and quantum computing hardware in simple terms.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Baader-Meinhof Phenomenon (Frequency Illusion)",
+      "hook": "Ever learn a new word and suddenly hear it three times in the same day? Your brain is running an algorithm.",
+      "why_watch": "Universal psychological experience that makes viewers say 'I thought this was just me!', driving massive engagement in comments.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The 1977 'Wow!' Signal",
+      "hook": "In 1977, a telescope recorded a 72-second radio signal from deep space that matches every criterion of an alien transmission.",
+      "why_watch": "Factual scientific mystery with zero confirmed resolution, triggering deep curiosity and speculation among space enthusiasts.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Mpemba Effect: Hot Water Freezing Faster Than Cold",
+      "hook": "Boiling water can freeze faster than cold water, and modern physicists still argue about why.",
+      "why_watch": "Defies basic common sense and invites viewers to test it themselves at home, creating strong retention and replay value.",
+      "viral_score": 7,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Dancing Plague of 1518",
+      "hook": "In 1518, a woman stepped into a street in France and started dancing—within a month, 400 people were dancing until they collapsed.",
+      "why_watch": "Eerie, well-documented historical mystery; naturally hooks viewers wanting to know the psychological explanation (mass psychogenic illness).",
+      "viral_score": 8,
+      "production_difficulty": 3
+    }
+  ]
+}
