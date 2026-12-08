@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "DNA Data Storage",
+      "hook": "Every single piece of data ever created by humanity could fit inside a teaspoon of DNA.",
+      "why_watch": "It challenges human perception of scale and shows a mind-bending glimpse into the future of computing and biology.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Doorway Effect (Psychology)",
+      "hook": "Ever walked into a room and instantly forgot why you were there? Your brain actually hit 'delete'.",
+      "why_watch": "High relatability; almost every human has experienced this, and learning the evolutionary science behind it is satisfying.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Rogue Planets in Deep Space",
+      "hook": "Right now, billions of orphan planets are drifting through absolute darkness with no sun.",
+      "why_watch": "Evokes existential awe and cosmic dread; visually captivating when paired with dark space imagery.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Wood Wide Web (Fungal Communication)",
+      "hook": "Trees aren't silent—they use an underground fungal internet to share food, sound alarms, and even sabotage rivals.",
+      "why_watch": "Subverts common knowledge about plant passivity and turns forests into complex, sentient-like communities.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Antikythera Mechanism",
+      "hook": "In 1901, divers found a 2,000-year-old mechanical computer that shouldn't have existed for another thousand years.",
+      "why_watch": "Historical mystery and 'out-of-place artifact' intrigue that taps into curiosity about lost ancient knowledge.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for 1 Second?",
+      "hook": "If Earth stopped rotating for just one single second, everything not tied to bedrock would instantly fly eastward at 1,000 mph.",
+      "why_watch": "Classic high-stakes 'what if' scenario that triggers instant imagination and catastrophizing curiosity.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Biological Immortality of Turritopsis dohrnii",
+      "hook": "There is one creature on this planet that literally cheats death by resetting its age backwards.",
+      "why_watch": "The concept of reversing age sounds like science fiction, but it is real biology, making it an instant scroll-stopper.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Sailing Stones of Death Valley",
+      "hook": "For nearly a century, 700-pound boulders were sliding across a dry desert floor leaving trails—with no footprints around them.",
+      "why_watch": "A legendary natural mystery with a clever scientific resolution (micro-ice sheets and gentle wind).",
+      "viral_score": 7,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Gravitational Time Dilation Near a Black Hole",
+      "hook": "If you spent just one hour near the event horizon of a supermassive black hole, seven years would pass on Earth.",
+      "why_watch": "Relativistic physics sounds counterintuitive, triggering deep curiosity and debate in the comments section.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Inattentional Blindness",
+      "hook": "Your brain intentionally hides up to 80% of reality from you right now—and you can't even tell.",
+      "why_watch": "Creates cognitive dissonance and can be paired with an interactive on-screen visual test that boosts retention rate.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    }
+  ]
+}
