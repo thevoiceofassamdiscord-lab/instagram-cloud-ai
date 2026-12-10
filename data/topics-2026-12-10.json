@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Coldest Place in the Known Universe (The Boomerang Nebula)",
+      "hook": "There is a place in deep space that is colder than the empty void of the universe itself.",
+      "why_watch": "It defies common intuition about deep space temperatures, sparking deep curiosity about cosmic physics using easy-to-understand contrasts.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "What Happens If GPS Shuts Down for 60 Seconds",
+      "hook": "If GPS satellites shut off for just 60 seconds, airplanes wouldn't just lose direction—global power grids and financial markets would instantly freeze.",
+      "why_watch": "High-stakes 'what if' scenario that reveals how deeply modern human infrastructure quietly relies on precision satellite atomic clocks.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Immortal Jellyfish (Turritopsis dohrnii)",
+      "hook": "This tiny ocean creature has unlocked true biological immortality—by turning itself back into a baby whenever it gets old or injured.",
+      "why_watch": "Immortality is an eternal human fascination; discovering a real organism that resets its biological age captivates viewers.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The 1859 Carrington Event & Modern Vulnerability",
+      "hook": "In 1859, the Northern Lights were so bright that birds sang at 2 AM—and telegraph lines caught fire without being plugged in.",
+      "why_watch": "Combines a surreal historical event with a chilling modern realization: a similar solar flare today could send civilization into an instant blackout.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Phantom Vibration Syndrome",
+      "hook": "Ever felt your phone vibrate in your pocket, only to check and find zero notifications? Your brain literally hallucinated a physical touch.",
+      "why_watch": "Extremely relatable psychological phenomenon; nearly every smartphone user has experienced it and wants to know why.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Great Attractor",
+      "hook": "Our entire Milky Way galaxy is being dragged across the cosmos at 2 million kilometers per hour toward something invisible.",
+      "why_watch": "Cosmic scale mysteries trigger existential awe and curiosity about uncharted regions of our universe.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Underground Fungal Network ('Wood Wide Web')",
+      "hook": "Trees don't just stand silently in forests—they share food, warn neighbors of attacks, and even poison rivals through an underground biological internet.",
+      "why_watch": "Reframes something mundane (trees) into an active, intelligent network reminiscent of science fiction.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Olms: The Creatures That Don't Move for Years",
+      "hook": "Biologists tracked a cave salamander in Europe that did not move a single inch for seven straight years.",
+      "why_watch": "Mind-bending biological fact that sounds impossible, appealing to viewers' love for extreme animal adaptations.",
+      "viral_score": 7,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Voynich Manuscript",
+      "hook": "In 1912, an antique dealer found a 600-year-old book written in an uncrackable script, full of drawings of plants that don't exist on Earth.",
+      "why_watch": "Real-world historical enigma that codebreakers, AI, and linguists have failed to decipher for over a century.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Tetris Effect and Brain Neuroplasticity",
+      "hook": "If you play a game or do a repetitive task for hours, your brain will physically rewire itself to project those shapes onto the real world.",
+      "why_watch": "Explains a shared, strange experience people have after gaming or binge-working, offering a fascinating peek into how malleable brain wiring is.",
+      "viral_score": 7,
+      "production_difficulty": 2
+    }
+  ]
+}
