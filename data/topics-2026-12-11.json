@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Doorway Effect (Psychology)",
+      "hook": "Have you ever walked into a room and instantly forgotten why you went there? Your brain was literally hacked by the door frame.",
+      "why_watch": "It addresses a universal, highly relatable human glitch and explains the fascinating psychological mechanism behind 'event boundaries.'",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Rogue Planets in Deep Space (Space)",
+      "hook": "Right now, trillions of pitch-black planets are wandering through the void with no star, completely invisible until they hit something.",
+      "why_watch": "Taps into existential curiosity, cosmic horror, and the awe of hidden celestial bodies lurking in our galaxy.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Crow Generational Grudges (Nature / Animal Cognition)",
+      "hook": "If you wrong a crow today, its grandchildren will actively recognize your face and attack you a decade from now.",
+      "why_watch": "Surprising animal intelligence facts consistently perform well because they challenge human assumptions about consciousness in other species.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The 1859 Carrington Event (History & Tech)",
+      "hook": "In 1859, a solar flare made telegraph wires spark without being plugged in. If that same storm hit today, the global internet would disappear in seconds.",
+      "why_watch": "High stakes, historical backing, and modern fragility—viewers are fascinated by how easily our modern digital infrastructure could collapse.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Phenomenon of Blindsight (Neurology)",
+      "hook": "There are people who are completely blind, yet they can catch a ball thrown at them without knowing why.",
+      "why_watch": "Bizarre medical reality that sounds impossible, forcing viewers to re-evaluate how the brain processes unconscious vision.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "What If Earth Lost Oxygen for 5 Seconds? (What-If Scenario)",
+      "hook": "If Earth lost all oxygen for just five seconds, every concrete building on the planet would instantly turn to dust.",
+      "why_watch": "Counter-intuitive scientific domino effects hook attention instantly by revealing unexpected chemical dependencies in everyday objects.",
+      "viral_score": 10,
+      "production_difficulty": 5
+    },
+    {
+      "topic": "Aerogel: The Frozen Smoke (Technology & Materials)",
+      "hook": "This translucent block is 99.8% air, can withstand a direct blast from a blowtorch, and hold 4,000 times its own weight.",
+      "why_watch": "Visually striking sci-fi material that exists in reality, creating high visual retention and instant curiosity.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Gravitational Time Dilation (Physics)",
+      "hook": "Your head is technically aging faster than your feet, and Albert Einstein proved why.",
+      "why_watch": "Blows the viewer's mind with fundamental physics applied to their own physical body in a tangible, easy-to-grasp way.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Wood Wide Web (Nature / Fungi)",
+      "hook": "Forests aren't just collections of trees—they share a massive underground internet where dying trees send resources to younger ones.",
+      "why_watch": "Transforms the viewer's everyday perception of nature into an interconnected, sentient-like biological network.",
+      "viral_score": 7,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Lake Karachay: The Deadliest Spot on Earth (Factual Mystery / Science)",
+      "hook": "Standing next to this peaceful-looking lake for just 60 minutes will give you a fatal dose of invisible radiation.",
+      "why_watch": "Eerie real-world danger and forgotten historical consequence; viewers love learning about hidden hazardous zones on Earth.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    }
+  ]
+}
