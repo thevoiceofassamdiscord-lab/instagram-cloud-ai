@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Boötes Void: The Emptiest Place in the Universe",
+      "hook": "There is a patch of space so massive and completely empty that it shouldn't mathematically exist.",
+      "why_watch": "Taps into cosmic curiosity and existential awe; viewers love learning about eerie anomalies in deep space that challenge current astrophysics.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Call of the Void (L'appel du vide)",
+      "hook": "Have you ever stood on a high cliff or balcony and felt a sudden, terrifying urge to jump?",
+      "why_watch": "It addresses a deeply relatable, taboo psychological sensation that millions experience but rarely speak about, backed by cognitive science.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "DNA Data Storage",
+      "hook": "Every single photo, video, and website on the entire internet could fit inside a single teaspoon of liquid.",
+      "why_watch": "Presents a mind-bending technological breakthrough that redefines how people perceive biological molecules and the digital world.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for 5 Seconds?",
+      "hook": "If the Earth suddenly stopped rotating for just five seconds, the atmosphere would hit you like a supersonic shockwave.",
+      "why_watch": "Hypothetical catastrophe scenarios perform exceptionally well on short-form platforms because they trigger vivid, fast-paced mental imagery.",
+      "viral_score": 10,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Lake Natron: The Calcifying Lake",
+      "hook": "There is a real-world lake that turns living animals into literal stone statues.",
+      "why_watch": "Feels like dark fantasy or mythology brought to life; striking, haunting imagery keeps retention high while explaining simple alkaline chemistry.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Dancing Plague of 1518",
+      "hook": "In 1518, hundreds of people started dancing uncontrollably in the street—and couldn't stop until they collapsed.",
+      "why_watch": "Bizarre, real historical mysteries trigger high comments, debates on mass psychogenic illness, and strong viewer retention.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Rogue Planets: The Drifting Worlds",
+      "hook": "Right now, billions of orphan planets are hurtling through pitch-black space with no sun and no orbit.",
+      "why_watch": "Expands on popular space content with a dark, cinematic premise that most casual astronomy fans haven't deeply explored.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "False Memory Implantation",
+      "hook": "Psychologists have figured out how to easily implant a completely fake childhood memory into your head.",
+      "why_watch": "Challenges the viewer's trust in their own brain, triggering strong emotional reactions and high shareability among friends.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Immortal Jellyfish (Turritopsis dohrnii)",
+      "hook": "There is a creature in our oceans that figured out how to hit 'rewind' on aging and live forever.",
+      "why_watch": "Biological immortality directly contrasts universal human limitations, making the scientific mechanism behind transdifferentiation fascinating to general audiences.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Great Attractor",
+      "hook": "Our entire galaxy is currently being dragged toward an unseen point in space at over two million kilometers per hour.",
+      "why_watch": "An unresolved cosmic mystery on a massive scale; leaves viewers wanting more and sparks lively discussion in the comments section.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    }
+  ]
+}
