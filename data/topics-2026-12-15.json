@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Boötes Void: The Emptiest Place in the Universe",
+      "hook": "If you were placed in the center of the Boötes Void, you wouldn't see a single star in any direction.",
+      "why_watch": "Taps into cosmic horror and existential awe by explaining a 330-million-light-year-wide patch of space that should contain 10,000 galaxies, but holds barely any.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Doorway Effect: Why You Forget When Entering a Room",
+      "hook": "Ever walk into a room and instantly forget what you came for? Your brain actually just deleted your memory on purpose.",
+      "why_watch": "Instantly relatable everyday experience backed by cognitive science (event boundaries), giving viewers an immediate 'aha!' explanation for their own behavior.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Self-Healing Roman Concrete",
+      "hook": "Ancient Roman structures are 2,000 years old and getting stronger, while modern concrete crumbles in decades—and science finally knows why.",
+      "why_watch": "Contrasts ancient genius against modern limitations, revealing the recently cracked mystery of quicklime 'clasts' that seal cracks automatically.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for 5 Seconds?",
+      "hook": "If the Earth stopped spinning for just five seconds, everything not bolted down at the equator would be hurled sideways at over 1,000 miles per hour.",
+      "why_watch": "High-stakes speculative disaster scenario combining basic physics with dramatic visual imagery that keeps retention high until the end.",
+      "viral_score": 10,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Blindsight: Seeing Without Being Able to See",
+      "hook": "These people are completely blind, yet they can catch a ball thrown at their face without knowing how.",
+      "why_watch": "Fascinating neurological anomaly where the subconscious visual cortex processes stimuli even when conscious vision is completely destroyed.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "DNA Data Storage",
+      "hook": "A single teaspoon of DNA can store every movie, book, and piece of data ever created by humanity.",
+      "why_watch": "Mind-bending convergence of biology and computing that completely changes how viewers view data storage and the future of technology.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Boiling River of the Amazon (Shanay-Timpishka)",
+      "hook": "Deep in the Amazon rainforest sits a four-mile river so boiling hot that any animal that falls in is cooked alive within seconds.",
+      "why_watch": "Explores a real-life legendary geological wonder that defies normal geothermal expectations without being near an active volcano.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "GPS Satellites and Einstein's Time Travel",
+      "hook": "Your phone's GPS would fail by six miles every single day if engineers didn't program it for real-world time travel.",
+      "why_watch": "Shows how abstract theories of relativity directly impact everyday technology, making complex physics intuitive and relevant.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Kola Superdeep Borehole",
+      "hook": "Scientists spent 24 years digging the deepest hole on Earth, until the rock turned into plastic and forced them to stop.",
+      "why_watch": "True story of human exploration pushed to the extreme edge of the Earth's crust, sparking curiosity about what lies deep underground.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Turritopsis dohrnii: The Biologically Immortal Jellyfish",
+      "hook": "There is a creature swimming in our oceans right now that can literally reset its age back to infancy whenever it gets old or injured.",
+      "why_watch": "The biological mechanics of transdifferentiation feel like science fiction, raising questions about whether human aging could ever be reversed.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    }
+  ]
+}
