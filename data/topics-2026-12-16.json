@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "Rogue Planets Drifting in Deep Space",
+      "hook": "Right now, trillions of giant orphan planets are wandering through pitch-black space without a star.",
+      "why_watch": "Taps into cosmic existential curiosity and fear of the unknown with a fascinating astronomical reality.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Doorway Effect (Event Boundary Phenomenon)",
+      "hook": "Ever walked into a room and instantly forgot why you went in? Your brain just purged its short-term cache.",
+      "why_watch": "Instantly relatable daily occurrence explained by neuroscience, prompting viewers to tag friends and comment their own experiences.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Immortal Jellyfish (Turritopsis dohrnii)",
+      "hook": "There is a creature living in our oceans right now that biologically cannot die of old age.",
+      "why_watch": "Challenges fundamental human assumptions about mortality and aging using bizarre, verified marine biology.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "What If Earth Lost Oxygen for 5 Seconds?",
+      "hook": "If Earth lost all oxygen for just five seconds, the sky would go pitch black and every concrete building would instantly turn to dust.",
+      "why_watch": "High-stakes 'what if' scenario with counterintuitive scientific consequences that shock casual viewers.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Antikythera Mechanism: The 2,000-Year-Old Computer",
+      "hook": "In 1901, divers found a 2,000-year-old corroded bronze gear system that historically shouldn't exist.",
+      "why_watch": "Satisfies historical mystery lovers and tech enthusiasts; questions conventional timelines of human innovation.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Density of a Neutron Star",
+      "hook": "If you scooped up just one single teaspoon of a neutron star, it would weigh more than Mount Everest.",
+      "why_watch": "Mind-bending scale comparisons force viewers to re-watch to comprehend the physics.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Frequency Illusion (Baader-Meinhof Phenomenon)",
+      "hook": "Did you ever buy a new car or learn a new word, and suddenly see it everywhere? You're experiencing a glitch in human perception.",
+      "why_watch": "Validates a weird psychological bias everyone experiences, driving high comment-section engagement.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Extreme Pressure at the Mariana Trench",
+      "hook": "At the bottom of the ocean, the water pressure is equivalent to balancing a commercial airplane directly on your chest.",
+      "why_watch": "Visceral sensory comparison that triggers thalassophobia and deep-sea fascination.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The 1908 Tunguska Event",
+      "hook": "In 1908, a blast 1,000 times stronger than the Hiroshima atomic bomb flattened 80 million trees—and left zero impact craters.",
+      "why_watch": "Factual historical mystery with apocalyptic imagery and clear scientific explanations (airburst meteor).",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Post-Quantum Cryptography & The Harvest Attack",
+      "hook": "Foreign intelligence agencies are stealing encrypted data today that they can't read—just waiting for a future computer to unlock it.",
+      "why_watch": "Reveals a hidden, high-stakes cybersecurity reality that affects global privacy and the future of digital infrastructure.",
+      "viral_score": 7,
+      "production_difficulty": 3
+    }
+  ]
+}
