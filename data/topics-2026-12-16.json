@@ -1,74 +1,74 @@
 {
   "topics": [
     {
-      "topic": "Rogue Planets Drifting in Deep Space",
-      "hook": "Right now, trillions of giant orphan planets are wandering through pitch-black space without a star.",
-      "why_watch": "Taps into cosmic existential curiosity and fear of the unknown with a fascinating astronomical reality.",
-      "viral_score": 9,
-      "production_difficulty": 3
-    },
-    {
-      "topic": "The Doorway Effect (Event Boundary Phenomenon)",
-      "hook": "Ever walked into a room and instantly forgot why you went in? Your brain just purged its short-term cache.",
-      "why_watch": "Instantly relatable daily occurrence explained by neuroscience, prompting viewers to tag friends and comment their own experiences.",
+      "topic": "The Doorway Effect (Psychology)",
+      "hook": "Have you ever walked into a room and instantly forgotten why you went there? Your brain was actually wiped on purpose.",
+      "why_watch": "It addresses a universal, daily frustration with simple cognitive neuroscience, making viewers feel understood and validated.",
       "viral_score": 9,
       "production_difficulty": 2
     },
     {
-      "topic": "The Immortal Jellyfish (Turritopsis dohrnii)",
-      "hook": "There is a creature living in our oceans right now that biologically cannot die of old age.",
-      "why_watch": "Challenges fundamental human assumptions about mortality and aging using bizarre, verified marine biology.",
-      "viral_score": 8,
-      "production_difficulty": 3
-    },
-    {
-      "topic": "What If Earth Lost Oxygen for 5 Seconds?",
-      "hook": "If Earth lost all oxygen for just five seconds, the sky would go pitch black and every concrete building would instantly turn to dust.",
-      "why_watch": "High-stakes 'what if' scenario with counterintuitive scientific consequences that shock casual viewers.",
+      "topic": "Point Nemo: Earth's Most Isolated Place (Geography/Nature)",
+      "hook": "If you swim at Point Nemo, the closest living humans are orbiting 250 miles above your head in the Space Station.",
+      "why_watch": "Triggers deep curiosity and thalassophobia/isolation intrigue; the comparison to astronauts in space creates an immediate mental image.",
       "viral_score": 9,
-      "production_difficulty": 4
+      "production_difficulty": 3
     },
     {
-      "topic": "The Antikythera Mechanism: The 2,000-Year-Old Computer",
-      "hook": "In 1901, divers found a 2,000-year-old corroded bronze gear system that historically shouldn't exist.",
-      "why_watch": "Satisfies historical mystery lovers and tech enthusiasts; questions conventional timelines of human innovation.",
+      "topic": "The Carrington Event of 1859 (History/Science)",
+      "hook": "In 1859, a solar flare made telegraphs catch fire and work with no batteries. Here is what happens if one hits our modern world tomorrow.",
+      "why_watch": "High-stakes apocalyptic 'what if' based on real historical precedent that directly threatens smartphones, the internet, and the modern electrical grid.",
       "viral_score": 8,
       "production_difficulty": 4
     },
     {
-      "topic": "The Density of a Neutron Star",
-      "hook": "If you scooped up just one single teaspoon of a neutron star, it would weigh more than Mount Everest.",
-      "why_watch": "Mind-bending scale comparisons force viewers to re-watch to comprehend the physics.",
+      "topic": "The Immortal Jellyfish (Nature/Biology)",
+      "hook": "There is a creature on Earth that cannot die of old age—it can literally press rewind on its biological clock.",
+      "why_watch": "Biological immortality sounds like science fiction; viewers love learning about bizarre, rule-breaking organisms.",
       "viral_score": 8,
       "production_difficulty": 3
     },
     {
-      "topic": "The Frequency Illusion (Baader-Meinhof Phenomenon)",
-      "hook": "Did you ever buy a new car or learn a new word, and suddenly see it everywhere? You're experiencing a glitch in human perception.",
-      "why_watch": "Validates a weird psychological bias everyone experiences, driving high comment-section engagement.",
+      "topic": "Kessler Syndrome (Space/Technology)",
+      "hook": "A single stray bolt traveling at 17,500 mph could trigger a domino effect that traps humanity on Earth forever.",
+      "why_watch": "Explains a genuine, terrifying space hazard that threatens satellites, GPS, and future space exploration.",
       "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Broken Clock Illusion (Psychology/Perception)",
+      "hook": "Have you ever glanced at a ticking clock and felt like the second hand froze for way longer than a second?",
+      "why_watch": "Highlights a common sensory glitch called chronostasis, explaining how the brain actively edits visual perception to hide eye movements.",
+      "viral_score": 7,
       "production_difficulty": 2
     },
     {
-      "topic": "Extreme Pressure at the Mariana Trench",
-      "hook": "At the bottom of the ocean, the water pressure is equivalent to balancing a commercial airplane directly on your chest.",
-      "why_watch": "Visceral sensory comparison that triggers thalassophobia and deep-sea fascination.",
-      "viral_score": 9,
-      "production_difficulty": 3
-    },
-    {
-      "topic": "The 1908 Tunguska Event",
-      "hook": "In 1908, a blast 1,000 times stronger than the Hiroshima atomic bomb flattened 80 million trees—and left zero impact craters.",
-      "why_watch": "Factual historical mystery with apocalyptic imagery and clear scientific explanations (airburst meteor).",
+      "topic": "Rogue Planets (Space/Cosmology)",
+      "hook": "Billions of giant planets are currently drifting through pitch-black space without any star to orbit.",
+      "why_watch": "Evokes existential awe and cosmic dread; audiences are naturally fascinated by dark, wandering worlds.",
       "viral_score": 8,
       "production_difficulty": 4
     },
     {
-      "topic": "Post-Quantum Cryptography & The Harvest Attack",
-      "hook": "Foreign intelligence agencies are stealing encrypted data today that they can't read—just waiting for a future computer to unlock it.",
-      "why_watch": "Reveals a hidden, high-stakes cybersecurity reality that affects global privacy and the future of digital infrastructure.",
+      "topic": "The Wood Wide Web (Nature/Botany)",
+      "hook": "Trees are secretly talking to each other using a massive underground internet made of fungal threads.",
+      "why_watch": "Completely changes how people look at common forests by revealing secret cooperation, defense alerts, and nutrient trading.",
       "viral_score": 7,
       "production_difficulty": 3
+    },
+    {
+      "topic": "The First 48 Hours Without Humans (What If/Science)",
+      "hook": "If every human vanished right this second, here is the catastrophic domino effect that begins within 48 hours.",
+      "why_watch": "Speculative 'after humans' scenarios satisfy dark curiosity about infrastructure decay, pets, and nature reclaiming civilization.",
+      "viral_score": 9,
+      "production_difficulty": 5
+    },
+    {
+      "topic": "The Quantum Zeno Effect (Physics)",
+      "hook": "In quantum mechanics, watching an atom continuously can literally stop it from ever decaying.",
+      "why_watch": "Counter-intuitive physics facts provoke intense debate and re-watches as viewers try to wrap their heads around reality-bending principles.",
+      "viral_score": 7,
+      "production_difficulty": 4
     }
   ]
 }
