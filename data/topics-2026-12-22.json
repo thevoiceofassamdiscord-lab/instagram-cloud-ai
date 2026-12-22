@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Amazon's Boiling River (Shanay-Timpishka)",
+      "hook": "There is a river hidden deep in the Amazon that can boil animals alive within seconds.",
+      "why_watch": "High shock value and curiosity about an extreme, little-known natural phenomenon that defies standard geothermal expectations.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Anechoic Chamber Hallucinations",
+      "hook": "No human can survive more than 45 minutes inside the quietest room on Earth.",
+      "why_watch": "Psychological suspense and sensory deprivation pique universal morbid curiosity about the limits of the human mind.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Kessler Syndrome (The Orbital Trap)",
+      "hook": "A single piece of space trash could permanently trap humanity on Earth.",
+      "why_watch": "Taps into existential risk and space fascination; visual animations of chain reactions keep viewers hooked until the end.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Turritopsis dohrnii: The Biologically Immortal Jellyfish",
+      "hook": "Scientists discovered an animal that can theoretically live forever by resetting its age.",
+      "why_watch": "Addresses the universal human obsession with immortality and aging, explained through real marine biology.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for 5 Seconds?",
+      "hook": "If the Earth stopped spinning for just five seconds, supersonic winds would wipe continents clean.",
+      "why_watch": "Classic high-engagement 'what-if' catastrophic scenario backed by real physics and atmospheric mechanics.",
+      "viral_score": 10,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The 1859 Carrington Event & Modern Civilization",
+      "hook": "In 1859, the Sun threw a tantrum that set telegraphs on fire. If it happens today, the entire internet goes dark.",
+      "why_watch": "Connects historical reality to a terrifying modern vulnerability, triggering immediate shareability.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Kola Superdeep Borehole",
+      "hook": "It took scientists 20 years to dig the deepest hole on Earth—until the rocks began acting like plastic.",
+      "why_watch": "Explores the mystery of Earth's interior and subverts expectations of what deep underground geology actually looks like.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Quantum Levitation (Flux Pinning)",
+      "hook": "This object is frozen in mid-air and will stay upside down without using magnets.",
+      "why_watch": "Bizarre, counter-intuitive physics that looks like CGI or magic, prompting high rewatch rates and comments.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Tetris Effect and Subconscious Processing",
+      "hook": "Ever see falling blocks or game menus when you close your eyes? Your brain is physically rewriting itself.",
+      "why_watch": "Relatable phenomenon that almost every gamer or screen-user has experienced, offering a psychological explanation.",
+      "viral_score": 7,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Voynich Manuscript",
+      "hook": "The world's greatest codebreakers cracked every secret cipher in history—except this 600-year-old book.",
+      "why_watch": "A genuine historical and linguistic mystery featuring bizarre illustrations that provoke endless speculation.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    }
+  ]
+}
