@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Boötes Void: The Emptiest Place in the Universe",
+      "hook": "If you were placed in the center of the Boötes Void, you wouldn't see a single star in any direction.",
+      "why_watch": "Taps into cosmic dread and curiosity about the colossal scale and anomalies of outer space.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Doorway Effect: Why You Forget When Entering a Room",
+      "hook": "Have you ever walked into a room and instantly forgot what you came for? Your brain was tricked by an 'event boundary.'",
+      "why_watch": "Instantly relatable everyday phenomenon backed by cognitive psychology, making viewers tag friends.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for Just 5 Seconds?",
+      "hook": "If the Earth stopped spinning for just five seconds, everything not bolted to bedrock would be hurled eastward at 1,000 miles per hour.",
+      "why_watch": "High-stakes 'what if' speculative science scenario that provokes vivid visual imagination and engagement.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Gravitational Time Dilation: Your Head Ages Faster Than Your Feet",
+      "hook": "According to Einstein's relativity, your head is technically older than your feet right now.",
+      "why_watch": "A mind-bending physics concept explained through personal anatomy, creating an immediate 'wait, what?' moment.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Turritopsis dohrnii: The Biologically Immortal Jellyfish",
+      "hook": "There is a creature swimming in our oceans right now that can literally reset its age and live forever.",
+      "why_watch": "Biomimicry and immortality fascinate people across all demographics and prompt philosophical comments.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Antikythera Mechanism: The 2,000-Year-Old Analog Computer",
+      "hook": "In 1901, divers found a 2,000-year-old geared computer that shouldn't exist according to our history books.",
+      "why_watch": "Ancient technology mysteries attract high watch-time and trigger healthy debates in the comments.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "1816: The Year Without a Summer",
+      "hook": "In 1816, summer never arrived, snow fell in July, and the sky turned apocalyptic red.",
+      "why_watch": "Dramatic real-world historical event caused by the Tambora volcanic eruption, feeling almost like science fiction.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Extreme Physics of the Mariana Trench",
+      "hook": "At the deepest point of the ocean, the water pressure is equivalent to having 50 jumbo jets stacked on top of you.",
+      "why_watch": "Thalassophobia and deep-sea exploration evoke intense emotional and visual curiosity.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "False Memory Syndrome: How Easy It Is to Hack Human Memory",
+      "hook": "Psychologists can implant a completely fake childhood memory into your head in less than an hour.",
+      "why_watch": "Unsettling psychology facts make viewers question their own reality and spark viral shareability.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Post-Quantum Cryptography: The Day Encryption Breaks",
+      "hook": "One single breakthrough in quantum computing could instantly unlock every encrypted bank and password on Earth.",
+      "why_watch": "Touches on technological anxiety, cybersecurity, and future shock in an accessible way.",
+      "viral_score": 7,
+      "production_difficulty": 3
+    }
+  ]
+}
