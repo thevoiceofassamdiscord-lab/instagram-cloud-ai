@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Physics of Prince Rupert's Drop",
+      "hook": "A bullet cannot break this teardrop of glass, but clipping its tiny tail instantly turns it to dust.",
+      "why_watch": "It combines mind-bending counterintuitive physics with satisfying slow-motion visual curiosity that hooks viewers instantly.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for One Second?",
+      "hook": "If Earth stopped rotating for just one second, everything not anchored to bedrock would launch sideways at 1,000 miles per hour.",
+      "why_watch": "High-stakes 'what if' scenarios trigger visceral curiosity and stimulate immediate visual imagination and debate in comments.",
+      "viral_score": 10,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Dark Forest Solution to the Fermi Paradox",
+      "hook": "The universe isn't silent because aliens don't exist—it's silent because any civilization that makes noise gets hunted.",
+      "why_watch": "Existential dread and sci-fi mystery create high retention and spark intense debate among viewers.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Biological Immortality of Turritopsis Dohrnii",
+      "hook": "There is a creature swimming in the ocean right now that can literally reset its age back to infancy whenever it gets old.",
+      "why_watch": "Humans have an obsession with defying death; discovering a real animal that does it feels like real-life magic.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Antikythera Mechanism: 2,000-Year-Old Computer",
+      "hook": "In 1901, divers pulled a gear-driven machine from an ancient shipwreck that shouldn't have existed for another 1,400 years.",
+      "why_watch": "Ancient mystery combined with lost technology shocks people out of their assumptions about human history.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Psychology of the Pratfall Effect",
+      "hook": "Spilling coffee on your shirt during an interview might actually make people like you more, according to psychology.",
+      "why_watch": "Relatable social anxiety combined with a counterintuitive psychological hack that viewers can apply immediately.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Point Nemo: The Loneliest Spot on Earth",
+      "hook": "If you stand at Point Nemo, the closest humans to you are almost always orbiting 250 miles above your head in the International Space Station.",
+      "why_watch": "Taps into thalassophobia, geographic isolation, and the eerie fact that dead satellites are intentionally crashed there.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The 1986 Lake Nyos Silent Disaster",
+      "hook": "In 1986, an invisible cloud silently swept through a valley at night, suffocating 1,700 people without damaging a single building.",
+      "why_watch": "Opens like a terrifying mystery or supernatural event, resolved with an astonishing, rare scientific explanation (limnic eruption).",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Dead Internet Theory: How Much of the Web Is Real?",
+      "hook": "Over half of all internet traffic today doesn't come from humans—it comes from AI bots talking entirely to other AI bots.",
+      "why_watch": "Directly confronts the viewer on the platform they are currently using, prompting paranoia and curiosity about their own feeds.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Boomerang Nebula: The Coldest Place in Existence",
+      "hook": "Deep space is freezing, but the coldest known temperature in the entire universe is actually trapped inside a dying star.",
+      "why_watch": "Subverts expectations about the limits of extreme cosmic temperatures, delivering pure mind-expanding astronomical trivia.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    }
+  ]
+}
