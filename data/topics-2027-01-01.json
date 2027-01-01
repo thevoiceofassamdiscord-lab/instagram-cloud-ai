@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Doorway Effect (Event Boundary Phenomenon)",
+      "hook": "Ever walked into a room and instantly forgot what you went in there for? Your brain was actually hacked by the door.",
+      "why_watch": "It targets a universally relatable, daily frustration with a simple, fascinating psychological explanation.",
+      "viral_score": 9,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Boötes Void: The Creepiest Hole in the Universe",
+      "hook": "Astronomers found a void in space 330 million light-years wide that should contain 10,000 galaxies—yet it holds almost nothing.",
+      "why_watch": "Taps into cosmic dread, curiosity, and awe of the sheer scale and unexplained emptiness of the universe.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Aerogel: The Material That Defies Physics",
+      "hook": "This material is 99.8% air, can hold 4,000 times its own weight, and protects a flower against a blowtorch flame.",
+      "why_watch": "Extremely visually satisfying demonstration clips can be paired with high-tech materials science facts.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Secret Ocean Beneath Earth's Mantle",
+      "hook": "There is up to three times more water trapped 400 miles beneath our feet than in all oceans combined.",
+      "why_watch": "Subverts common knowledge about where Earth's water is stored, triggering disbelief and high shareability.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for Just One Second?",
+      "hook": "If Earth stopped rotating for literally one second, you wouldn't just stumble—everything not anchored to bedrock would launch eastward at 1,000 mph.",
+      "why_watch": "High-stakes 'what if' physics thought experiment with immediate, cinematic, and catastrophic consequences.",
+      "viral_score": 9,
+      "production_difficulty": 5
+    },
+    {
+      "topic": "The Immortal Jellyfish (Turritopsis dohrnii)",
+      "hook": "There is a creature living on Earth right now that has figured out how to become biologically immortal.",
+      "why_watch": "Nature defying the fundamental rule of aging always captivates viewers interested in biology and longevity.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Split-Brain Experiments: Two Minds in One Head",
+      "hook": "When doctors severed the bridge between both brain hemispheres, they discovered a disturbing reality: two separate conscious minds sharing one skull.",
+      "why_watch": "Deeply provocative neuroscience concept that forces viewers to question their own perception of consciousness and free will.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Boiling River of the Amazon (Shanay-Timpishka)",
+      "hook": "Deep in the Peruvian jungle lies a river so hot that any creature falling in is literally boiled alive within seconds.",
+      "why_watch": "Real-world natural anomaly that feels like myth or fantasy, driving high comments and search curiosity.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Rogue Planets: The Ghost Worlds Wandering Deep Space",
+      "hook": "Billions of orphan planets are drifting through interstellar space right now, completely detached from any star or solar system.",
+      "why_watch": "Introduces a mysterious astronomical reality that challenges the traditional understanding of how planets exist.",
+      "viral_score": 8,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "The Voynich Manuscript: History's Most Unbreakable Cipher",
+      "hook": "In 1912, an ancient illustrated book was found written in an unknown language—and not even modern supercomputers can decode a single sentence.",
+      "why_watch": "Historical mystery that remains genuinely unsolved, inviting audience theories, debate, and wonder.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    }
+  ]
+}
