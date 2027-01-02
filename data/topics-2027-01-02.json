@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "The Boötes Void: The Eeriest Place in the Universe",
+      "hook": "If Earth were located inside the Boötes Void, we wouldn’t have discovered other galaxies existed until the 1960s.",
+      "why_watch": "Taps into cosmic horror and existential curiosity by visualizing an incomprehensibly vast 330-million-light-year pocket of near-total emptiness.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Frequency Illusion (Baader-Meinhof Phenomenon)",
+      "hook": "Have you ever learned a weird new word, and suddenly started hearing it everywhere the next day?",
+      "why_watch": "Explains a universal, 'glitch-in-the-matrix' psychological sensation that almost every viewer has personally experienced.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "The Immortal Jellyfish (Turritopsis dohrnii)",
+      "hook": "There is a tiny creature in our oceans that has unlocked the biological secret to living forever.",
+      "why_watch": "Human fascination with anti-aging and immortality meets bizarre, counter-intuitive marine biology.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Dead Internet Theory",
+      "hook": "What if the internet you are scrolling right now isn't real, and most accounts you interact with are bots talking to each other?",
+      "why_watch": "Explores a deeply relevant modern paranoia regarding AI content, social media algorithms, and digital authenticity.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "What If Earth Stopped Spinning for Just 1 Second?",
+      "hook": "If the Earth abruptly stopped rotating for literally one second, almost everything on the surface would instantly launch east at supersonic speed.",
+      "why_watch": "A dramatic, physics-based disaster hypothetical with high visual and narrative shock value.",
+      "viral_score": 9,
+      "production_difficulty": 4
+    },
+    {
+      "topic": "Lake Natron: The Water That Calcifies Animals",
+      "hook": "There is a blood-red lake on Earth with a pH so extreme it can turn birds and bats into literal stone statues.",
+      "why_watch": "Visually stunning and macabre natural phenomenon with high scroll-stopping aesthetic potential.",
+      "viral_score": 9,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Science of Déjà Vu",
+      "hook": "That strange sensation that you’ve already lived this exact moment isn't intuition—it’s a slight delay inside your brain’s memory filing system.",
+      "why_watch": "Demystifies a relatable everyday mystery using accessible neuroscience, sparking self-reflection.",
+      "viral_score": 8,
+      "production_difficulty": 2
+    },
+    {
+      "topic": "Göbekli Tepe: The Site That Broke the Historical Timeline",
+      "hook": "This massive megalithic complex was built over 11,000 years ago—long before historians believed humans were capable of building monuments.",
+      "why_watch": "Ancient mystery and archaeology that challenges commonly taught historical narratives; highly engaging comment section debate driver.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "Gravitational Time Dilation: Why Your Head is Older Than Your Feet",
+      "hook": "Due to Einstein's theory of general relativity, the top of your head is aging slightly faster than your feet.",
+      "why_watch": "A mind-bending physics concept explained through an immediate, personalized fact that forces the viewer to rethink reality.",
+      "viral_score": 8,
+      "production_difficulty": 3
+    },
+    {
+      "topic": "The Voynich Manuscript: History's Uncrackable Book",
+      "hook": "Neither the world’s top cryptographers nor modern supercomputers have been able to translate a single word of this 600-year-old illustrated book.",
+      "why_watch": "A real-world historical cipher mystery with strange illustrations of undiscovered plants and unreadable alphabets.",
+      "viral_score": 7,
+      "production_difficulty": 2
+    }
+  ]
+}
